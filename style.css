@@ -1,0 +1,95 @@
+/* Самый верхний хедер */
+.main_head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background: rgb(255, 200, 200);
+    border-radius: 16px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    margin-bottom: 5px;
+}
+
+p {
+  max-width: 65ch;           /* Ограничение ширины строки (60–75 символов) — глаза не устают */
+  margin-bottom: 1.2em;      /* Отступ между абзацами */
+}
+
+/* Навы с ссылками */
+nav ul {
+    display: flex;
+    border-radius: 16px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    padding: 10px 42px;
+    gap: 24px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 1px 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.75);
+    color: #ff7d7d;
+    font-weight: 255;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: #f63b4b;
+    font-weight: 500;
+}
+
+/* header h1 {
+    font-size: 20px;
+    margin: 0;
+} */
+
+header h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+div span header h1 {
+    padding: 1px 10px;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.75);
+}
+
+/* Футер кредитор */
+.foot_credits {
+    display: flex;
+    border-radius: 16px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background: rgb(255, 200, 200)
+}
+
+.skeletoni_class {
+    /* display: flexbox;
+    position: absolute; right: 5px; */
+    padding: 5px 5px;
+    width: 115px;
+    height: auto;
+}
+
+.zabbix_information {
+    display: flex;
+    border-radius: 16px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    padding: 10px 42px;
+    gap: 24px;
+}
+
+.zabbix_information_text {
+    /* color: #ff8080; */
+    line-height: 25px;
+    text-shadow: 0 0 2px rgba(0,0,0,0.5);
+
+    /* -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+}
+
+.zabbix_logo {
+    width: 100px;
+    height: auto;
+}
