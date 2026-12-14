@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zabbix Мониторинг</title>
     <link rel="icon" type="image/png" href="images/zabbix2.png">
-    <link rel="stylesheet" href="style.css?v=1.0.2"">
+    <link rel="stylesheet" href="style.css?v=1.0.2">
+    <!-- href="style.css?v=1.0.2""> -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 
 <body>
     <header class="main_head">
         <div>
-            <img src="images/zabbix2.png" alt="Штука" class="zabbix_logo">
-            <h1>ZABBIX MONITORING SYSTEM</h1>
-            <span id="last-update"> version beta 0.1.2</span>
+            <span><img src="images/zabbix2.png" alt="Штука" class="zabbix_logo"> <h1>ABBIX MONITORING SYSTEM </h1> </span>
+            <!-- <h1>ZABBIX MONITORING SYSTEM</h1> -->
+            <span id="last-update"> version beta 0.2.1</span>
         </div>
     </header>
 
@@ -44,23 +45,24 @@
     <main>
         <article>
             <header>
-                <h2>Article Title</h2>
-                <p>Published on <time datetime="2026-11-27">27 Ноября, 2026</time></p>
+                <h2>Запуск бета-версии системы мониторинга Zabbix</h2>
+                <p>Выпуск от<time datetime="2026-11-27"> 27 Ноября, 2026</time></p>
             </header>
-            <section>
-                <p>This is the content of the article.</p>
+            <section class="article_text">
+                <p>Сегодня мы рады представить первую бета-версию нашего кастомного дашборда для мониторинга серверной инфраструктуры. В текущем обновлении реализован сбор метрик с Zabbix API, визуализация загрузки процессора, сетевого трафика и оперативной памяти. Система работает в связке с Apache2 и обновляет данные в реальном времени. В ближайших планах — добавление системы авторизации и настройка алертов.</p>
             </section>
             <footer>
-                <p>Author: Mister. D</p>
+                <p>Author: a certain Mr.YOZH</p>
             </footer>
         </article>
 
         <aside>
-            <h2>Related Links</h2>
+            <h2> Дашборды и графики метрик </h2>
             <ul>
-                <li><a href="#link1">Link 1</a></li>
-                <li><a href="#link2">Link 2</a></li>
-                <li><a href="#link3">Link 3</a></li>
+                <li><a href="http://172.17.0.1:8080/history.php?action=showgraph&itemids%5B%5D=42269">[System.cpu.util] - Системные утилитарные метрики ЦПУ</a></li>
+                <li><a href="http://172.17.0.1:8080/history.php?action=showgraph&itemids%5B%5D=50766">vm.memory.size[available] - ВМ Доступный размер памяти </a></li>
+                <li><a href="http://172.17.0.1:8080/history.php?action=showgraph&itemids%5B%5D=42240">[system.uptime] - Системная метрика времени работы</a></li>
+                <li><a href="http://172.17.0.1:8080/history.php?action=showgraph&itemids%5B%5D=50787">vfs.file.contents["/sys/class/net/enp3s0/operstate"] - Состояние Ethernet интерфейса</a></li>
             </ul>
         </aside>
 
@@ -78,7 +80,8 @@
 
 
     <footer class="foot_credits">
-        <p>&copy; 2026 Zabbix Monitoring site. All right reserved. </p>
+        <div><p>&copy; 2026 Zabbix Monitoring site. All right reserved.</p> </div>
+        <div><p>Разработано в рамках курсового проекта. Автор: a certain Mr.YOZH</p></div>
     </footer>
 
     <script src="app.js"></script>
