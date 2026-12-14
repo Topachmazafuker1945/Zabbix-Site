@@ -2,7 +2,6 @@
 
 ![Version](https://img.shields.io/badge/version-beta%200.2.0-blue.svg)
 ![Status](https://img.shields.io/badge/status-active-success.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 Кастомный веб-дашборд для визуализации метрик сервера и веб-сервера, получаемых через **Zabbix API**. Проект разработан в рамках курсовой работы и представляет собой связку Zabbix (Docker) + Python (мост) + Apache2 (Frontend).
 
@@ -31,6 +30,7 @@
 │   ├── app.js              # Логика загрузки JSON и рендера графиков
 │   └── data/               
 │       └── metrics.json    # Файл, куда Python складывает метрики (генерируется автоматически)
-├── /opt/zabbix-bridge/     # Директория Python-скриптов
-│   └── push_metrics.py     # Скрипт-курьер (Zabbix API -> Apache2)
+├── /opt/python-zabbix/     # Директория Python-скриптов
+│   └── main.py     # Скрипт-курьер (Zabbix API -> Apache2)
+    └── bot.py     # Скрипт-курьер (Zabbix API -> Apache2)
 └── /opt/zabbix-docker/     # Директория с docker-compose.yml для Zabbix
