@@ -16,8 +16,8 @@
 
 ## 🛠️ Стек технологий
 
-*   **Backend:** Python 3, Flask, `requests`, `zabbix_utils`
-*   **Frontend:** HTML5, CSS3 (Flexbox, CSS Grid, Glassmorphism), Vanilla JavaScript, Chart.js
+*   **Backend:** Python 3, `requests`, `zabbix_utils`
+*   **Frontend:** HTML5, CSS3, Vanilla JavaScript, app.js
 *   **Мониторинг:** Zabbix 7.0 (в Docker), Zabbix Agent
 *   **Веб-сервер:** Apache2, mod_proxy
 *   **Инфраструктура:** Docker, Docker Compose, Ubuntu 26.04
